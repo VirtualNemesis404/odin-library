@@ -3,3 +3,74 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+h1{
+    margin: 16px 8px;
+    text-align: center;
+}
+
+body > div{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.btn{
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: rgb(113, 222, 4);
+    justify-content: center;
+    box-shadow: 2px 2px 3px gray;
+}
+.btn:hover{
+    background-color: rgb(96, 174, 19);
+}
+
+.table{
+    table-layout: fixed;
+    width: clamp(480px,90%,720px);
+    margin: 10px auto;
+    border-collapse: collapse;
+}
+
+.cell{
+    padding: 6px 4px;
+    border: 1px solid black;
+}
+
+dialog{
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    margin: auto;
+    min-width: 280px;
+    height: 320px;
+}
+
+dialog > div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+input:focus{
+    outline-color: rgb(74, 148, 0);
+}
+
+dialog > form > div{
+    margin-bottom: 12px;
+    display: grid;
+    gap: 6px;
+}
+
+button[command = "close"], .delete-btn{
+    background-color: rgb(226, 36, 36);
+    box-shadow: 1px 1px 1px lightgray;
+    color: rgb(232, 232, 232);
+}
+
+button[command = "close"]:hover, .delete-btn:hover{
+    background-color: rgb(180, 0, 0);
+}
